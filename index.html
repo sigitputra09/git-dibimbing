@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivenzo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-[#1a093d] to-[#1b0638] text-white min-h-screen">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-6 md:px-10 py-4 md:py-6">
+    <!-- Logo -->
+    <h1 class="text-xl md:text-2xl font-bold">Triven<span class="text-purple-400">zo</span></h1>
+
+    <!-- Menu (hidden on mobile) -->
+    <nav class="hidden md:flex gap-8 text-sm">
+      <a href="#" class="hover:text-purple-400 transition">Home</a>
+      <a href="#" class="hover:text-purple-400 transition">About</a>
+      <a href="#" class="hover:text-purple-400 transition">Services</a>
+      <a href="#" class="hover:text-purple-400 transition">Contact</a>
+    </nav>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-4 md:gap-6">
+      <select class="bg-transparent border-none text-sm outline-none">
+        <option class="bg-black">EN</option>
+        <option class="bg-black">ID</option>
+      </select>
+      <a href="#" class="flex items-center gap-2">
+        <span class="hidden sm:block">Login</span>
+        <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-black">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.968 9.968 0 0112 15c2.21 0 4.254.72 5.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row justify-between items-center px-6 md:px-20 py-10 md:py-16">
+    <!-- Left -->
+    <div class="md:w-1/2 space-y-6 text-center md:text-left">
+      <p class="flex items-center justify-center md:justify-start gap-2 text-sm text-gray-300">
+        <span class="text-purple-400">★</span> 4.7/5 We are in top rating
+      </p>
+      <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold leading-snug">
+        MAKING ACCESS TO <br class="hidden sm:block"> SHORTAGE AND UNLICENSED <br class="hidden sm:block"> PHARMACEUTICALS EASY
+      </h2>
+      <p class="text-gray-400 text-sm md:text-base">
+        Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+        <a href="#" class="px-6 py-3 bg-purple-500 rounded-full text-white font-semibold hover:bg-purple-600">Get Started</a>
+        <a href="#" class="px-6 py-3 border border-white rounded-full font-semibold hover:bg-white hover:text-black">Learn more</a>
+      </div>
+    </div>
+
+    <!-- Right (Image) -->
+    <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
+      <img src="https://assets.weforum.org/article/image/xho4dHMhp3SOSDIXzgtaTPQjnKG96tY_zEwdcrB7elE.jpg" alt="Medicine" class="w-3/4 sm:w-2/3 md:w-full max-w-md">
+    </div>
+  </section>
+  
+</body>
+</html>
